@@ -31,11 +31,6 @@ This project analyzes retail sales data using MySQL and Microsoft Power BI to id
 - Total Orders
 - Total Quantity Sold
 
-## Team Members
-1. Zaid Ansari
-2. Arif Ali
-3. Hashim Farooque
-4. Abhishek Chandra
 
 ## Conclusion
 This project demonstrates how SQL and Power BI help analyze retail sales data and support data-driven business decisions.
